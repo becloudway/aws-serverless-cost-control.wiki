@@ -2,7 +2,11 @@ During development and testing stage of serverless solutions, it is paramount to
 
 To solve this problem we have developed Serverless Cost Control (SCC). SCC captures metrics for a real-time reflection of the serverless costs and adds anomaly detection to your serverless resources on which one can configure alerts. SCC can take automatic action when a threshold is reached, e.g. throttling of a lambda function.
 
-SCC gives an almost immediate insight in the serverless costs you are incurring as opposed to AWS Billing which can take up to 24hrs. 
+SCC gives an almost immediate insight in the serverless costs you are incurring as opposed to AWS Billing which can take up to 24hrs. The costs in the graph below are what you would pay if the current load were maintained for a month.
+
+![Estimated Charges](https://media.githubusercontent.com/media/becloudway/aws-serverless-cost-control/assets/montly-estimated-charges.png)
+
+With SCC you can also have an overview of your exact serverless costs (free tier not included) month by month.
 
 ![Monthly Cost](https://media.githubusercontent.com/media/becloudway/aws-serverless-cost-control/assets/monthly-cost.png)
 
