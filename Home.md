@@ -4,6 +4,8 @@ To solve this problem we have developed Serverless Cost Control (SCC). SCC captu
 
 SCC gives an almost immediate insight in the serverless costs you are incurring as opposed to AWS Billing which can take up to 24hrs. 
 
+![Monthly Cost](https://media.githubusercontent.com/media/becloudway/aws-serverless-cost-control/assets/monthly-cost.png)
+
 ## Configuration
 
 ### Stack
