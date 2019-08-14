@@ -4,7 +4,13 @@ SCC has built in anomaly detection and will start assessing all your resources a
 
 The anomaly detection is based on the [Random Cut Forest algorithm](https://docs.aws.amazon.com/kinesisanalytics/latest/sqlref/sqlrf-random-cut-forest.html) and requires a Kinesis application. If you are not planning on using this feature, we recommend turning the application off in order not to incur unnecessary costs.
  
+### "Normal" behaviour includes regular peaks
+
 ![Anomaly Graph](https://media.githubusercontent.com/media/becloudway/aws-serverless-cost-control/assets/anomaly-graph.png)
+
+### "Abnormal" behaviour
+
+![Anomaly Graph - abnormal](https://media.githubusercontent.com/media/becloudway/aws-serverless-cost-control/assets/cost-anomalies.png)
 
 ## Roadmap
 
