@@ -1,1 +1,5 @@
-Welcome to the aws-serverless-cost-control wiki!
+During development and testing stage of serverless solutions, it is paramount to keep the number of utilised resources and their costs under control. Due to the scaling model of a serverless architecture, it happens that the number of resources increases uncontrolled, due, for example, to a software bug. Default AWS monitoring is more often than not insufficient, and precious time is lost before the problem is noticed, diagnosed and remedied.
+
+To solve this problem we have developed Serverless Cost Control (SCC). SCC captures metrics for a real-time reflection of the serverless costs and adds anomaly detection to your serverless resources on which one can configure alerts. SCC can take automatic action when a threshold is reached, e.g. throttling of a lambda function.
+
+SCC gives an almost immediate insight in the serverless costs you are incurring as opposed to AWS Billing which can take up to 24hrs. 
