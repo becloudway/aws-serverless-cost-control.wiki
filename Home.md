@@ -3,3 +3,27 @@ During development and testing stage of serverless solutions, it is paramount to
 To solve this problem we have developed Serverless Cost Control (SCC). SCC captures metrics for a real-time reflection of the serverless costs and adds anomaly detection to your serverless resources on which one can configure alerts. SCC can take automatic action when a threshold is reached, e.g. throttling of a lambda function.
 
 SCC gives an almost immediate insight in the serverless costs you are incurring as opposed to AWS Billing which can take up to 24hrs. 
+
+# Deployment
+
+These steps are for a manual deployment to your stack. In the future, an AWS Marketplace solution will be made available.
+
+```bash
+# Clone repository
+$ git clone git@github.com:becloudway/aws-serverless-cost-control.git
+
+# Install dependencies
+$ npm install
+
+# Build SCC
+$ npm run build
+
+# Package build
+$ npm run package
+
+# Upload build artifacts to S3 (public-read)
+$ aws s3 cp s3://my-deployment-bucket/build ./build/functions.zip
+
+# Deploy monitoring stack to your AWS account
+$ aws cloudformation deploy --template-file cloudformation/monitoring-stack.yaml --stack-name STACK_NAME --profile AWS_PROFILE --region AWS_REGION --parameter-overrides PARAMETER_OVERRIDES --capabilities=CAPABILITY_NAMED_IA
+```
