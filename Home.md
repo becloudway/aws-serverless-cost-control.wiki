@@ -4,7 +4,7 @@ To solve this problem we have developed Serverless Cost Control (SCC). SCC captu
 
 SCC gives an almost immediate insight in the serverless costs you are incurring as opposed to AWS Billing which can take up to 24hrs. 
 
-# Configuration
+## Configuration
 
 Configuration happens in the form of Cloudformation Parameters:
 
@@ -18,7 +18,7 @@ By default all serverless resources (Lambda, DynamoDB, Aurora) will be monitored
 * _IncludeTags_: if provided, only resources with given tags with value "true" will be included (comma separated list).
 * _ExcludeTags_: exclude resources with given tag(s)
 
-# Deployment
+## Deployment
 
 These steps are for a manual deployment to your stack. In the future, an AWS Marketplace solution will be made available.
 
