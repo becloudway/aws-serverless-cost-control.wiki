@@ -6,6 +6,7 @@ SCC gives an almost immediate insight in the serverless costs you are incurring 
 
 ## Configuration
 
+### Stack
 Configuration happens in the form of Cloudformation Parameters:
 
 * _MetricNameSpace_ (default: Cloudway/Serverless/Monitoring)
@@ -17,6 +18,13 @@ By default all serverless resources (Lambda, DynamoDB, Aurora) will be monitored
 
 * _IncludeTags_: if provided, only resources with given tags with value "true" will be included (comma separated list).
 * _ExcludeTags_: exclude resources with given tag(s)
+
+### Individual resources
+
+Two extra tags can be used for further configuring single serverless resources:
+
+* _scc-cost-limit_: specifies the threshold at which an alert will be issued (default: _10_)
+* _scc-actionable_: specifies whether a resource may be throttled automatically by SCC (default: _false_)
 
 ## Deployment
 
